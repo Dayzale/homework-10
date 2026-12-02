@@ -1,0 +1,172 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+.btn {
+    padding: 12px 28px;
+    font-size: 16px;
+    color: #ffffff;
+    background-color: #4a56e2;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+.btn-1:hover {
+    background-color: #000000;
+    border-radius: 0;
+}
+
+.btn-2:hover {
+    background-color: #ffffff;
+    color: #111111;
+    border-color: #111111;
+}
+
+.btn-3:hover {
+    background-color: #f04e7d;
+    border-radius: 999px;
+    border-color: #000000;
+}
+
+.box-1 {
+    width: 250px;
+    height: 250px;
+    background-color: #cccccc;
+    color: #111111;
+    border: 2px solid transparent;
+    border-radius: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.5s ease;
+    margin-bottom: 40px;
+    margin-top: 40px;
+}
+
+.box-1:hover {
+    width: 350px;
+    height: 350px;
+    background-color: #f7e800;
+    border-color: #111111;
+    border-radius: 40px 0 40px 0;
+}
+
+.wepro-card {
+    width: 280px;
+    padding: 28px;
+    background-color: #000000;
+    color: #ffffff;
+    font-family: monospace;
+    transition: all 0.5s ease;
+}
+
+.wepro-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    background-color: #eef1f8;
+    color: #111111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-bottom: 20px;
+    transition: all 0.5s ease;
+}
+
+.wepro-title {
+    margin: 0 0 14px;
+    font-size: 20px;
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.wepro-text {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #d8dce6;
+    transition: all 0.3s ease;
+}
+
+.wepro-card:hover {
+    background-color: #1d3893;
+}
+
+.wepro-card:hover .wepro-icon {
+    background-color: #f04e7d;
+    color: #111111;
+}
+
+.wepro-card:hover .wepro-text {
+    color: #b44c9c;
+}
+
+.circles-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 40px;
+}
+
+.circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: #f7e800;
+    color: #111111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.4s ease;
+}
+
+.circle::before {
+    content: "100x100";
+    transition: all 0.4s ease;
+}
+
+.circles-group:hover .circle {
+    background-color: #000000;
+    color: #f7e800;
+}
+
+.circles-group:hover .circle-1 {
+    width: 150px;
+    height: 150px;
+    font-size: 20px;
+}
+
+.circles-group:hover .circle-1::before {
+    content: "150x150";
+}
+
+.circles-group:hover .circle-2 {
+    width: 50px;
+    height: 50px;
+    font-size: 10px;
+    transform: translateY(-28px);
+}
+
+.circles-group:hover .circle-2::before {
+    content: "50x50";
+}
+
+.circles-group:hover .circle-3 {
+    width: 100px;
+    height: 100px;
+}
